@@ -1,0 +1,48 @@
+.panel {
+  padding: 1.65rem;
+  border: 1px solid #204f3e;
+  border-radius: 1.35rem;
+  background: radial-gradient(ellipse at top right, #2c624a, transparent 73%), #194333;
+  color: #f4fbf5;
+  box-shadow: 0 12px 32px #27372a14;
+}
+
+.panel h2 { margin: 0; font-size: 1rem; font-weight: 650; }
+
+.percentage {
+  margin: 1.1rem 0 0.8rem;
+  font: 500 clamp(3.25rem, 6vw, 4.25rem)/1 Georgia, serif;
+  letter-spacing: -0.05em;
+}
+
+.panel progress {
+  display: block;
+  width: 100%;
+  height: 0.45rem;
+  appearance: none;
+  overflow: hidden;
+  border: 0;
+  border-radius: 1rem;
+  background: #527a66;
+  color: #c4ecc7;
+}
+
+.panel progress::-webkit-progress-bar { background: #527a66; }
+.panel progress::-webkit-progress-value { border-radius: 1rem; background: #c4ecc7; }
+.panel progress::-moz-progress-bar { border-radius: 1rem; background: #c4ecc7; }
+
+.stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: 1.3rem 0 0;
+  border-top: 1px solid #ffffff35;
+}
+
+.stats div { display: grid; gap: 0.35rem; padding: 0.9rem 0 0; }
+.stats div + div { padding-left: 1rem; }
+.stats dt { color: #cde0d3; font-size: 0.875rem; }
+.stats dd { grid-row: 1; margin: 0; font-size: 1.5rem; font-weight: 650; }
+
+@media (max-width: 31rem) {
+  .panel { padding: 1rem; }
+}

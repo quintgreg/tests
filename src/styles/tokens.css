@@ -1,0 +1,11 @@
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #1d3229;
+  background: #f3f6f2;
+  --muted: #53655b;
+  --line: #e0e8df;
+  --green: #1e523e;
+  --green-hover: #153e30;
+  --danger-text: #91392e;
+}

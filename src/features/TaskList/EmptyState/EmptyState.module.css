@@ -1,0 +1,55 @@
+.state {
+  display: grid;
+  min-height: 14rem;
+  justify-items: center;
+  align-content: center;
+  padding: 1.5rem 0.5rem;
+  text-align: center;
+}
+
+.icon {
+  width: 4rem;
+  height: 4rem;
+  display: grid;
+  place-items: center;
+  margin-bottom: 1rem;
+  border-radius: 1.25rem;
+  background: #edf5ed;
+  color: #508063;
+}
+
+.checklist {
+  position: relative;
+  width: 1.65rem;
+  height: 1.95rem;
+  border: 2px solid currentColor;
+  border-radius: 0.32rem;
+  transform: rotate(-8deg);
+}
+
+.checklist::before {
+  position: absolute;
+  top: 0.4rem;
+  left: 0.3rem;
+  width: 0.25rem;
+  height: 0.42rem;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(42deg);
+  content: "";
+}
+
+.checklist::after {
+  position: absolute;
+  top: 0.55rem;
+  right: 0.27rem;
+  width: 0.45rem;
+  height: 2px;
+  border-radius: 1px;
+  background: currentColor;
+  box-shadow: 0 0.48rem currentColor;
+  content: "";
+}
+
+.title { margin: 0; font-size: 1.125rem; font-weight: 650; }
+.description { margin: 0.4rem 0 0; color: var(--muted); line-height: 1.5; }

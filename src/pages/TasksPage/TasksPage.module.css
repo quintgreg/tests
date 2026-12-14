@@ -1,0 +1,22 @@
+.panel {
+  min-width: 0;
+  padding: 1.65rem;
+  border: 1px solid var(--line);
+  border-radius: 1.35rem;
+  background: #fff;
+  box-shadow: 0 12px 32px #27372a09;
+}
+
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (max-width: 31rem) {
+  .panel { padding: 1rem; }
+}

@@ -1,0 +1,30 @@
+.header { margin-bottom: 2rem; }
+
+.icon {
+  width: 3rem;
+  height: 3rem;
+  display: grid;
+  place-items: center;
+  border: 1px solid #d0e4d4;
+  border-radius: 0.95rem;
+  background: #e3efe4;
+  color: var(--green);
+}
+
+.checkmark {
+  width: 0.65rem;
+  height: 1.1rem;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: translateY(-2px) rotate(42deg);
+}
+
+.title {
+  margin: 0.95rem 0 0;
+  font: 500 clamp(2.5rem, 6vw, 4.5rem)/1.05 Georgia, serif;
+  letter-spacing: -0.06em;
+}
+
+@media (max-width: 31rem) {
+  .header { margin-bottom: 1.35rem; }
+}

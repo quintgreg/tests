@@ -1,0 +1,60 @@
+.row {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 3.65rem;
+  padding: 0.3rem 0;
+}
+
+.row + .row { border-top: 1px solid var(--line); }
+
+.label {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 0.7rem;
+  min-width: 0;
+  min-height: 2.75rem;
+  padding: 0.4rem 0.3rem;
+  cursor: pointer;
+}
+
+.checkbox {
+  flex: none;
+  width: 1.2rem;
+  height: 1.2rem;
+  margin: 0;
+  accent-color: var(--green);
+  cursor: pointer;
+}
+
+.title { overflow-wrap: anywhere; line-height: 1.45; }
+.checkbox:checked + .title { color: var(--muted); text-decoration: line-through; }
+
+.deleteButton {
+  display: grid;
+  flex: none;
+  width: 2.75rem;
+  height: 2.75rem;
+  place-items: center;
+  border: 0;
+  border-radius: 0.55rem;
+  background: transparent;
+  color: #607367;
+}
+
+.deleteButton:hover { background: #fbeeea; color: #963b30; }
+
+.trash {
+  position: relative;
+  top: 0.12rem;
+  width: 0.68rem;
+  height: 0.7rem;
+  border: 1.5px solid currentColor;
+  border-top: 0;
+  border-radius: 0 0 0.17rem 0.17rem;
+}
+
+.trash::before, .trash::after { position: absolute; background: currentColor; content: ""; }
+.trash::before { top: -0.18rem; left: -0.19rem; width: 0.88rem; height: 1.5px; }
+.trash::after { top: -0.34rem; left: 0.13rem; width: 0.23rem; height: 2px; }
